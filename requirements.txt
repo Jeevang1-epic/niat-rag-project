@@ -1,0 +1,6 @@
+streamlit>=1.36
+pypdf>=4.2
+cryptography>=42.0
+langsmith>=0.1.95
+groq>=0.9.0
+python-dotenv>=1.0

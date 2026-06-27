@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+
+# Competition corpus artifacts generated locally from the Kaggle data.
+data/policy_corpus.json
+data/policy_corpus.secret.txt
+data/pdfs/
+
+# Generated submission files.
+outputs/
+submission.csv
+submission_preview.csv
