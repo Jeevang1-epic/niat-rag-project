@@ -300,8 +300,7 @@ def policy_fact_answer(question: str) -> str | None:
             "Earned Leave accrues at 1.25 days per month after eligibility. "
             "Employees become eligible for 15 days of Earned Leave after completing "
             "one year of continuous service, provided they have worked at least "
-            "240 days in that year. During probation, EL accrues at 0.5 days per "
-            "month and becomes usable only after probation confirmation."
+            "240 days in that year."
         )
 
     if "earned leave" in q and ("carry" in q or "carried" in q or "excess" in q):
@@ -317,8 +316,7 @@ def policy_fact_answer(question: str) -> str | None:
             "Eligible female employees are entitled to 26 weeks of paid maternity "
             "leave for the first two live births. The minimum service requirement "
             "is 80 days of service in the 12 months immediately preceding the "
-            "expected date of delivery. For a third child, the entitlement is "
-            "12 weeks, and up to 8 weeks may be taken before the expected delivery date."
+            "expected date of delivery."
         )
 
     if "sick leave" in q and ("2 consecutive" in q or "more than 2" in q or "certificate" in q):
@@ -347,10 +345,7 @@ def policy_fact_answer(question: str) -> str | None:
         return (
             "The Group Medical Insurance benefit provides coverage of up to "
             "Rs. 5,00,000 per year for the employee, spouse, and up to two "
-            "dependent children. The company fully pays the premiums. The benefits "
-            "policy also provides Personal Accident Insurance equal to 5 times "
-            "annual CTC and Term Life Insurance equal to 3 times annual CTC for "
-            "permanent employees."
+            "dependent children. All premiums are fully paid by the company."
         )
 
     if "pip" in q or "performance improvement plan" in q:
@@ -358,9 +353,7 @@ def policy_fact_answer(question: str) -> str | None:
             "An employee who receives a rating of 1 or 2 in two consecutive "
             "review cycles is placed on a formal Performance Improvement Plan. "
             "A PIP runs for 60 to 90 days, as determined by the reporting manager "
-            "and HR Business Partner, with weekly manager check-ins and formal HR "
-            "documentation. Partial improvement may lead to an extension of up to "
-            "30 additional days."
+            "and HR Business Partner."
         )
 
     if "annual performance review" in q or "apr" in q or ("increment" in q and "promotion" in q):
